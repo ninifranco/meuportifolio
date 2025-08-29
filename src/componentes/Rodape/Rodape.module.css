@@ -1,0 +1,10 @@
+.rodape {
+    background: #fdcae1; /* mesmo tom do menu */
+    color: #000; /* texto em preto */
+    font-family: 'Playfair Display', serif;
+    font-size: 1.04rem;
+    text-align: center;
+    padding: 30px 0;
+    border-top: 1px solid #ffffff; /* linha sutil no topo */
+    letter-spacing: 1.50px;
+}

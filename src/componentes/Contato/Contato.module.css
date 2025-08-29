@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400&display=swap');
+ 
+.titulo{
+    font-family: 'Great Vibes', cursive;
+    font-size: 5rem;
+    text-align: center; /* centraliza o título */
+    margin: 190px 10px 10px 10px;
+    color: #ff3798;
+   
+}
+ 
+.paragrafo{
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.5rem;
+    line-height: 1.6;
+    text-align: center;  /* centraliza o parágrafo */
+    max-width: 1000px;    /* limita a largura para não esticar demais */
+    margin: 2rem auto;   /* centraliza horizontalmente e dá espaçamento vertical */
+}
+ 
+ 
+.contatos {
+    padding: 2rem;
+    text-align: center;
+}
+ 
+.contatos a {
+    color: #73071B;
+    text-decoration: none;
+}
+ 
+.contatos a:hover {
+    text-decoration: underline;
+}
+ 
+.banner {
+    display: flex;
+    grid-template-columns: 1fr 1fr;
+  }
+ 
+@media (max-width: 744px) {
+ 
+    .banner {
+        display: block;
+      }
+  }

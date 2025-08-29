@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Luxurious+Script&family=Rouge+Script&family=Tangerine:wght@400;700&family=WindSong:wght@400;500&display=swap');
+ 
+h1{
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 4.2rem;
+  font-weight: 500;
+  /*color: #553f24;*/
+  /* text-align: center; */
+  margin: 100px 0 1px;
+  letter-spacing: 4px;
+}
+
+ 
+h2{
+   font-family: 'Cinzel Decorative', serif;
+    font-size: 4.2rem;
+    font-weight: 400;
+    color: #ff3bb0;
+    /* text-align: center; */
+    margin: 1px 9rem 80px;
+    letter-spacing: 4px;
+}
+
+.home {
+   /* padding: 3rem 7.5rem 6.25rem;*/
+  background-color: var(--azul-escuro);
+  color: var(--branco);
+  display: flex;
+    /* grid-template-columns: 1fr 1fr; */
+}
+
+.espacamento{
+  padding: 20px;
+  margin: 15px;
+}
+
+.tamanho{
+  max-width: 800px;
+}
+
+h3{
+  margin: 0px;
+   padding: 60px;
+  /* margin-right: 40px; */
+  font-size: 25px;
+}
+
+
+.h4{
+    padding: 27px;
+    font-size: 20px;
+
+}
+
+.imagens {
+    position: relative;
+    height: 350px;
+}
+ 
+.minhaFoto {
+    position:absolute;      
+     top: 30%;                 
+    left: 100%;                
+    /* transform: translate(-50%, -50%);  */
+    z-index: -981; 
+    max-width: 350px;
+    max-height: 350px;
+    /* object-fit: cover; */
+    border-radius: 50%;
+   
+}
+
+
+
+ /* .texto {
+  width: 50%;
+} */
+
+.imagem {
+  width: 40%;
+} 
+
+
+
+/* .lista{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 1.5rem;
+    margin-block: 1rem;
+} */

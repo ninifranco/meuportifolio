@@ -1,0 +1,60 @@
+body{
+    background:#ffe6ed
+}
+
+/* Fundo clean em marrom claro/bege */
+.menuheader {
+    background:#fdcae1;
+    border-bottom: 1px solid #000000; /* linha sutil para separar */
+     position: fixed;
+    width: 100%; 
+  }
+ 
+  .menucontainer {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 40px;
+  }
+ 
+  /* Nav bem espaçado */
+  .menunav {
+    display: flex;
+    justify-content: center;
+    gap: 80px; /* bastante espaço entre os links */
+  }
+ 
+  /* Links minimalistas e elegantes */
+  .menunav a {
+    position: relative;
+    color: #000000;
+    font-weight: 500;
+    font-size: 1.05rem;
+    text-decoration: none;
+    padding: 8px 0;
+    transition: color 0.3s ease;
+    
+    
+
+    
+  }
+ 
+  /* Underline elegante */
+  .menunav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background-color: #ff66c4; /* marrom suave */
+    transition: width 0.3s ease;
+  
+  }
+ 
+  .menunav a:hover {
+    color: #ff66c4; /* marrom de destaque */
+  }
+ 
+  .menunav a:hover::after {
+    width: 100%;
+  }
